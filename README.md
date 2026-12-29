@@ -10,6 +10,9 @@ PCB designers: Yash Pawar & Saket Vishvanath
  
 Future Tasks:
   - Create Snout Blueprint
+
+
+FINAL REVISIONS IN SNOUT_Robot_prototype1_final FOLDER
  
 MQ sensor spreadsheet: https://docs.google.com/document/d/1WxxYH2gU7Pd9VmdtscAi4bh86LN_FRYd6QYzOM1a1H0/edit?tab=t.0 
 MQ sensor module aide: https://circuitdigest.com/microcontroller-projects/interfacing-mq2-gas-sensor-with-arduino 
